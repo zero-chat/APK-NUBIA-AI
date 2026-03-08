@@ -1,12 +1,171 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-    <meta http-equiv="refresh" content="0; url=http://xxyyzzviiip.xyzraa.biz.id:3165/login" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nubia AI - Catbox Style</title>
+    <!-- Font Inter untuk tampilan modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #1e293b;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            padding: 2rem 1.5rem;
+            text-align: center;
+        }
+
+        /* Judul kecil */
+        .brand {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #3b82f6;
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* Kotak foto persegi besar (catbox) */
+        .catbox {
+            width: 100%;
+            aspect-ratio: 1 / 1; /* mempertahankan bentuk persegi */
+            background: #f1f5f9;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -8px rgba(0,0,0,0.15), 0 5px 15px rgba(0,0,0,0.05);
+            overflow: hidden;
+            margin: 1.5rem 0 2.5rem 0;
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .catbox:hover {
+            transform: scale(1.01);
+            box-shadow: 0 25px 45px -10px rgba(0,0,0,0.2);
+        }
+
+        /* Gambar dari placekitten (bisa diganti dengan URL catbox lain) */
+        .catbox img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Atau jika ingin menggunakan ikon/teks sebagai pengganti gambar */
+        .catbox-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(145deg, #e2e8f0, #f8fafc);
+            color: #64748b;
+            font-size: 3rem;
+            font-weight: 600;
+        }
+
+        /* Tombol vertikal */
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.2s ease;
+            border: 2px solid transparent;
+            text-align: center;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .btn-login {
+            background: #3b82f6;
+            color: white;
+            border-color: #3b82f6;
+        }
+
+        .btn-login:hover {
+            background: #2563eb;
+            border-color: #2563eb;
+            box-shadow: 0 10px 20px -5px rgba(59,130,246,0.4);
+            transform: translateY(-2px);
+        }
+
+        .btn-register {
+            background: transparent;
+            color: #3b82f6;
+            border-color: #3b82f6;
+        }
+
+        .btn-register:hover {
+            background: #eef2ff;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -5px rgba(59,130,246,0.2);
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 3rem;
+            color: #94a3b8;
+            font-size: 0.9rem;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 1.5rem;
+        }
+    </style>
 </head>
 <body>
-    <!-- Redirect cepat, pengunjung hampir tidak melihat halaman ini -->
-    <p>Mengarahkan ke halaman tujuan...</p>
-    <!-- Jika browser tidak support meta refresh, fallback ke link -->
-    <p>Jika tidak diarahkan otomatis, <a href="http://xxyyzzviiip.xyzraa.biz.id:3165/login">klik di sini</a>.</p>
+    <div class="container">
+        
+
+        <!-- Kotak foto persegi besar (catbox) - menggunakan gambar kucing dari placekitten -->
+        <div class="catbox">
+            <!-- Ganti src dengan URL gambar catbox yang diinginkan -->
+            <img src="https://files.catbox.moe/m6gayw.jpg" alt="Catbox" />
+        </div>
+
+        <!-- Versi alternatif jika gambar tidak muncul: tampilkan placeholder -->
+        <!-- <div class="catbox">
+            <div class="catbox-placeholder">🐱</div>
+        </div> -->
+
+        <!-- Tombol vertikal: Login di atas, Registrasi di bawah -->
+        <div class="buttons">
+            <a href="http://xxyyzzviiip.xyzraa.biz.id:3165/login" class="btn btn-login">Login</a>
+            <a href="https://wa.me/6285709917087" class="btn btn-register">Registrasi</a>
+        </div>
+
+        <footer>
+            &copy; 2026 Nubia AI. Arya [ CEO ].
+        </footer>
+    </div>
+
+    <!-- Catatan: 
+         - Ganti href pada tombol dengan URL yang diinginkan (misal: https://nubia.ai/login).
+         - Ganti src gambar dengan URL dari catbox (misal: https://catbox.moe/.../image.jpg) jika ada.
+         - Jika ingin menggunakan gambar sendiri, cukup ganti link pada tag <img>.
+    -->
 </body>
 </html>
